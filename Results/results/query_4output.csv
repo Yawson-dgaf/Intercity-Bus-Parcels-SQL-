@@ -1,0 +1,462 @@
+"city","terminal_name","total_parcels","fragile_parcels","damaged_parcels","total_weight_kg","total_shipping_fee_ghs"
+"Takoradi","Takoradi Tanokrom Terminal 9",12,2,0,262.11,855.27
+"Tamale","Tamale Vitting Terminal 20",9,1,0,228.13,715.32
+"Kumasi","Kumasi Atonsu Terminal 6",10,2,0,211.23,698.09
+"Takoradi","Takoradi Market Circle Terminal 3",8,1,1,209.81,654.53
+"Takoradi","Takoradi Essikado Terminal 2",7,1,0,206.06,630.15
+"Takoradi","Takoradi Anaji Terminal 22",8,1,0,192.72,611.80
+"Accra","Accra Achimota Terminal 20",7,2,0,191.96,604.89
+"Accra","Accra Tudu Terminal 6",7,5,0,176.30,595.76
+"Takoradi","Takoradi Mpintsin Terminal 17",6,2,0,184.10,570.25
+"Tamale","Tamale Kalpohin Terminal 9",7,0,0,182.54,561.34
+"Takoradi","Takoradi Effiakuma Terminal 3",7,2,0,168.33,545.81
+"Kumasi","Kumasi Adum Terminal 22",6,0,0,177.79,534.48
+"Tamale","Tamale Aboabo Terminal 24",7,3,0,157.47,528.67
+"Tamale","Tamale Gumani Terminal 2",7,3,0,155.88,524.70
+"Kumasi","Kumasi Atonsu Terminal 18",7,2,0,154.71,511.79
+"Cape Coast","Cape Coast UCC Gate Terminal 16",7,1,0,149.87,489.68
+"Tamale","Tamale Tishigu Terminal 15",6,0,0,157.14,482.84
+"Kumasi","Kumasi Asafo Terminal 5",7,2,0,141.92,479.81
+"Kumasi","Kumasi Asafo Terminal 17",5,4,0,144.61,476.54
+"Accra","Accra Kaneshie Terminal 8",5,3,0,146.79,471.98
+"Kumasi","Kumasi Santasi Terminal 12",9,3,0,118.95,462.35
+"Kumasi","Kumasi Ahodwo Terminal 16",5,1,0,150.57,461.42
+"Cape Coast","Cape Coast Ayensu Terminal 10",5,2,0,140.89,447.22
+"Cape Coast","Cape Coast Ekon Terminal 12",5,1,0,135.28,423.21
+"Cape Coast","Cape Coast Adisadel Terminal 12",4,0,0,144.83,422.08
+"Accra","Accra East Legon Terminal 12",5,0,1,137.46,418.65
+"Kumasi","Kumasi Tech Junction Terminal 24",5,1,0,131.51,413.78
+"Kumasi","Kumasi Asafo Terminal 2",5,2,0,122.56,401.40
+"Cape Coast","Cape Coast Ekon Terminal 10",5,0,0,129.51,398.78
+"Cape Coast","Cape Coast Elmina Junction Terminal 6",4,2,0,125.63,394.09
+"Cape Coast","Cape Coast Ayensu Terminal 3",6,1,0,112.24,380.60
+"Takoradi","Takoradi Effiakuma Terminal 16",6,0,0,114.66,376.65
+"Accra","Accra Adenta Terminal 8",4,1,0,118.71,366.78
+"Tamale","Tamale Lamashegu Terminal 8",6,1,0,106.28,365.70
+"Cape Coast","Cape Coast Kakumdo Terminal 6",5,1,0,110.97,362.43
+"Cape Coast","Cape Coast Amamoma Terminal 11",4,1,0,115.07,357.67
+"Takoradi","Takoradi Effiakuma Terminal 12",4,3,0,106.88,357.20
+"Accra","Accra Circle Terminal 8",4,1,0,113.89,354.73
+"Kumasi","Kumasi Sofoline Terminal 9",4,0,1,116.52,351.30
+"Tamale","Tamale Tishigu Terminal 21",4,4,0,100.28,350.70
+"Accra","Accra Lapaz Terminal 22",5,3,0,96.09,345.22
+"Takoradi","Takoradi Anaji Terminal 23",4,0,2,112.06,340.15
+"Takoradi","Takoradi Market Circle Terminal 24",3,1,0,113.91,339.77
+"Cape Coast","Cape Coast Kotokuraba Terminal 20",4,1,0,106.65,336.62
+"Cape Coast","Cape Coast Kakumdo Terminal 8",4,0,1,109.65,334.12
+"Kumasi","Kumasi Tech Junction Terminal 4",3,1,0,107.10,322.75
+"Accra","Accra Osu Terminal 18",4,0,0,101.60,314.00
+"Takoradi","Takoradi Sekondi Terminal 10",4,1,0,91.39,298.47
+"Takoradi","Takoradi Inchaban Terminal 14",3,2,0,93.19,297.97
+"Cape Coast","Cape Coast Abura Terminal 13",5,1,0,85.03,297.57
+"Takoradi","Takoradi Kojokrom Terminal 13",4,0,0,94.70,296.74
+"Cape Coast","Cape Coast Kotokuraba Terminal 18",6,0,0,80.68,291.70
+"Kumasi","Kumasi Ejisu Terminal 5",4,0,0,91.75,289.37
+"Kumasi","Kumasi Adum Terminal 10",3,2,1,87.77,284.42
+"Cape Coast","Cape Coast UCC Gate Terminal 21",3,1,0,90.89,282.23
+"Kumasi","Kumasi Kejetia Terminal 8",5,2,0,69.77,269.43
+"Cape Coast","Cape Coast Moree Terminal 21",3,0,0,87.97,264.93
+"Tamale","Tamale Kalpohin Terminal 8",4,0,0,81.66,264.16
+"Takoradi","Takoradi Ntankoful Terminal 9",3,0,0,87.54,263.84
+"Kumasi","Kumasi Ejisu Terminal 23",3,0,0,85.70,259.25
+"Cape Coast","Cape Coast Adisadel Terminal 6",3,0,0,82.63,251.57
+"Takoradi","Takoradi Effiakuma Terminal 5",2,0,0,88.00,250.00
+"Accra","Accra Madina Terminal 7",3,1,0,75.92,244.80
+"Kumasi","Kumasi Abuakwa Terminal 14",2,0,0,85.47,243.68
+"Kumasi","Kumasi Abuakwa Terminal 19",3,1,0,73.96,239.90
+"Accra","Accra Spintex Terminal 4",3,2,0,69.69,239.22
+"Kumasi","Kumasi Kwadaso Terminal 15",3,0,0,76.41,236.04
+"Tamale","Tamale Choggu Terminal 8",3,1,0,71.48,233.70
+"Tamale","Tamale Kanvilli Terminal 22",3,0,1,74.17,230.44
+"Kumasi","Kumasi Tech Junction Terminal 12",3,1,0,69.71,229.27
+"Kumasi","Kumasi Adum Terminal 23",3,1,0,68.29,225.73
+"Takoradi","Takoradi Mpintsin Terminal 13",3,2,0,62.60,221.50
+"Accra","Accra Adenta Terminal 12",2,0,0,74.37,215.93
+"Cape Coast","Cape Coast Ekon Terminal 1",2,0,0,73.53,213.83
+"Cape Coast","Cape Coast Ola Terminal 9",4,0,1,59.07,207.67
+"Kumasi","Kumasi Ejisu Terminal 4",3,0,0,64.37,205.92
+"Kumasi","Kumasi Kejetia Terminal 21",2,1,0,66.08,205.20
+"Tamale","Tamale Nyohini Terminal 12",3,0,0,63.97,204.92
+"Kumasi","Kumasi Asafo Terminal 7",4,0,0,57.35,203.37
+"Kumasi","Kumasi Tech Junction Terminal 8",3,0,0,62.30,200.75
+"Accra","Accra Tema Terminal 11",2,1,0,61.95,194.87
+"Kumasi","Kumasi Bantama Terminal 4",2,1,0,61.60,194.00
+"Takoradi","Takoradi Apremdo Terminal 8",2,1,0,60.62,191.55
+"Accra","Accra Weija Terminal 7",2,0,0,64.24,190.59
+"Tamale","Tamale Kanvilli Terminal 12",3,1,1,54.14,190.34
+"Kumasi","Kumasi Ahodwo Terminal 24",2,0,0,63.84,189.61
+"Kumasi","Kumasi Sofoline Terminal 14",3,0,0,57.28,188.20
+"Tamale","Tamale Kanvilli Terminal 7",3,0,0,56.97,187.43
+"Takoradi","Takoradi New Takoradi Terminal 15",3,0,0,55.87,184.67
+"Tamale","Tamale Vitting Terminal 9",3,1,0,49.48,178.70
+"Cape Coast","Cape Coast Ekon Terminal 14",2,2,0,50.83,177.07
+"Kumasi","Kumasi Ahodwo Terminal 20",2,1,0,53.23,173.07
+"Cape Coast","Cape Coast Amamoma Terminal 7",2,1,0,52.96,172.40
+"Takoradi","Takoradi Kojokrom Terminal 24",2,1,0,52.88,172.20
+"Tamale","Tamale Datoyili Terminal 4",3,1,0,45.33,168.31
+"Tamale","Tamale Nyohini Terminal 19",2,0,1,54.78,166.95
+"Accra","Accra Kasoa Terminal 6",2,1,0,49.91,164.77
+"Kumasi","Kumasi Ahodwo Terminal 1",2,1,0,48.33,160.83
+"Cape Coast","Cape Coast Amamoma Terminal 17",2,0,0,51.57,158.93
+"Takoradi","Takoradi Apremdo Terminal 1",2,0,0,49.06,152.66
+"Tamale","Tamale Buipe Road Terminal 18",2,0,0,48.36,150.89
+"Accra","Accra Spintex Terminal 1",2,1,0,43.89,149.73
+"Accra","Accra Kaneshie Terminal 13",3,0,0,41.56,148.90
+"Cape Coast","Cape Coast Pedu Terminal 15",2,1,0,42.26,145.65
+"Accra","Accra Kasoa Terminal 16",1,1,0,47.51,143.77
+"Accra","Accra Achimota Terminal 18",2,0,0,45.40,143.50
+"Takoradi","Takoradi Ntankoful Terminal 20",2,0,0,44.61,141.53
+"Kumasi","Kumasi Kwadaso Terminal 14",1,1,0,45.88,139.70
+"Kumasi","Kumasi Sofoline Terminal 12",1,1,0,45.09,137.73
+"Takoradi","Takoradi Sekondi Terminal 16",2,0,0,42.69,136.73
+"Tamale","Tamale Kalpohin Terminal 14",2,1,0,38.54,136.35
+"Tamale","Tamale Buipe Road Terminal 13",2,2,0,34.18,135.46
+"Tamale","Tamale Kukuo Terminal 14",1,1,0,44.09,135.23
+"Tamale","Tamale Tishigu Terminal 7",3,2,0,27.83,134.57
+"Kumasi","Kumasi Asafo Terminal 20",1,0,0,47.73,134.32
+"Kumasi","Kumasi Kejetia Terminal 20",1,1,0,43.25,133.12
+"Cape Coast","Cape Coast UCC Gate Terminal 12",1,0,0,47.10,132.75
+"Accra","Accra Tema Terminal 13",2,0,0,41.01,132.52
+"Kumasi","Kumasi Sofoline Terminal 21",1,0,0,46.08,130.20
+"Kumasi","Kumasi Ayigya Terminal 6",1,0,0,45.20,128.00
+"Kumasi","Kumasi Ayigya Terminal 19",1,1,0,39.74,124.35
+"Tamale","Tamale Tishigu Terminal 4",2,1,1,33.61,124.02
+"Accra","Accra Circle Terminal 7",2,0,0,37.12,122.80
+"Takoradi","Takoradi Mpintsin Terminal 15",2,1,0,32.34,120.85
+"Kumasi","Kumasi Tech Junction Terminal 11",1,0,1,40.30,115.75
+"Accra","Accra Achimota Terminal 3",2,0,0,34.26,115.64
+"Takoradi","Takoradi Fijai Terminal 5",3,0,0,28.20,115.50
+"Tamale","Tamale Kalpohin Terminal 16",3,0,0,27.14,112.84
+"Kumasi","Kumasi Santasi Terminal 22",2,0,0,32.88,112.20
+"Cape Coast","Cape Coast Kakumdo Terminal 19",1,0,0,38.71,111.78
+"Tamale","Tamale Central Market Terminal 17",2,0,0,32.33,110.83
+"Takoradi","Takoradi Kojokrom Terminal 11",1,0,0,37.87,109.67
+"Takoradi","Takoradi Effiakuma Terminal 10",1,0,0,37.86,109.65
+"Accra","Accra Achimota Terminal 1",1,0,0,36.79,106.97
+"Accra","Accra Lapaz Terminal 3",1,0,0,36.74,106.85
+"Tamale","Tamale Buipe Road Terminal 24",1,0,0,36.70,106.75
+"Tamale","Tamale Choggu Terminal 18",2,0,1,30.36,105.90
+"Takoradi","Takoradi Mpintsin Terminal 18",3,1,0,20.15,105.38
+"Takoradi","Takoradi Fijai Terminal 12",1,0,0,36.11,105.28
+"Kumasi","Kumasi Kejetia Terminal 7",1,0,0,35.64,104.10
+"Cape Coast","Cape Coast Essuekyir Terminal 11",1,0,0,35.03,102.58
+"Kumasi","Kumasi Abuakwa Terminal 3",1,0,0,34.82,102.05
+"Kumasi","Kumasi Bantama Terminal 6",2,1,0,23.98,99.95
+"Kumasi","Kumasi Adum Terminal 2",1,0,0,33.58,98.95
+"Tamale","Tamale Tishigu Terminal 6",1,0,0,33.58,98.95
+"Cape Coast","Cape Coast Ayensu Terminal 24",1,0,0,32.63,96.58
+"Tamale","Tamale Jisonayili Terminal 24",1,0,0,32.39,95.97
+"Cape Coast","Cape Coast Elmina Junction Terminal 1",1,0,0,32.19,95.47
+"Accra","Accra Kaneshie Terminal 2",1,0,0,31.32,93.30
+"Kumasi","Kumasi Ejisu Terminal 8",1,0,0,31.23,93.08
+"Cape Coast","Cape Coast Nkanfoa Terminal 9",2,1,0,20.97,92.43
+"Cape Coast","Cape Coast Nkanfoa Terminal 22",1,0,0,30.59,91.47
+"Cape Coast","Cape Coast Moree Terminal 2",1,1,0,26.53,91.33
+"Accra","Accra East Legon Terminal 16",2,0,0,23.77,89.43
+"Kumasi","Kumasi Abuakwa Terminal 18",2,1,0,19.23,88.08
+"Kumasi","Kumasi Atonsu Terminal 5",1,1,0,24.84,87.10
+"Kumasi","Kumasi Sofoline Terminal 11",2,0,0,22.15,85.37
+"Kumasi","Kumasi Kejetia Terminal 6",1,0,0,27.14,82.85
+"Tamale","Tamale Aboabo Terminal 1",2,0,0,19.97,79.93
+"Tamale","Tamale Aboabo Terminal 2",1,0,0,25.86,79.65
+"Tamale","Tamale Tishigu Terminal 17",1,1,0,21.59,78.97
+"Cape Coast","Cape Coast Kakumdo Terminal 24",2,0,0,19.26,78.14
+"Accra","Accra Achimota Terminal 10",1,0,0,25.23,78.08
+"Cape Coast","Cape Coast Ayensu Terminal 7",1,1,0,19.75,74.38
+"Takoradi","Takoradi Sekondi Terminal 6",1,0,0,23.65,74.12
+"Accra","Accra Kasoa Terminal 12",1,0,0,22.76,71.90
+"Kumasi","Kumasi Sofoline Terminal 7",1,0,0,22.15,70.38
+"Cape Coast","Cape Coast UCC Gate Terminal 17",1,0,0,22.04,70.10
+"Accra","Accra Spintex Terminal 14",1,0,0,20.23,65.58
+"Accra","Accra Tudu Terminal 22",1,0,0,20.15,65.38
+"Accra","Accra Dansoman Terminal 23",1,0,0,18.81,62.02
+"Accra","Accra Achimota Terminal 19",1,1,0,14.78,61.95
+"Takoradi","Takoradi Kwesimintsim Terminal 23",1,0,0,16.24,55.60
+"Tamale","Tamale Kanvilli Terminal 11",1,1,0,11.92,54.80
+"Takoradi","Takoradi Market Circle Terminal 10",1,1,0,11.22,53.05
+"Accra","Accra Tudu Terminal 16",1,0,0,14.78,51.95
+"Cape Coast","Cape Coast Amamoma Terminal 4",1,0,0,14.25,50.62
+"Cape Coast","Cape Coast Abura Terminal 17",1,0,0,13.88,49.70
+"Kumasi","Kumasi Atonsu Terminal 15",1,0,0,12.94,47.35
+"Cape Coast","Cape Coast Amamoma Terminal 13",1,0,0,12.56,46.40
+"Kumasi","Kumasi Asafo Terminal 18",1,0,0,12.34,45.85
+"Takoradi","Takoradi Essikado Terminal 11",1,1,0,7.85,44.62
+"Kumasi","Kumasi Abuakwa Terminal 16",1,0,0,11.33,43.33
+"Tamale","Tamale Tishigu Terminal 10",1,0,0,10.08,40.20
+"Accra","Accra Kasoa Terminal 1",1,0,0,9.12,37.80
+"Tamale","Tamale Central Market Terminal 13",1,0,0,7.81,34.52
+"Cape Coast","Cape Coast UCC Gate Terminal 5",1,0,0,7.71,34.27
+"Takoradi","Takoradi Kwesimintsim Terminal 2",1,1,0,1.79,29.48
+"Takoradi","Takoradi Ntankoful Terminal 22",1,1,0,1.78,29.45
+"Tamale","Tamale Gumani Terminal 4",1,0,0,5.78,29.45
+"Kumasi","Kumasi Sofoline Terminal 3",1,0,0,4.97,27.42
+"Kumasi","Kumasi Kwadaso Terminal 9",1,1,0,0.81,27.02
+"Accra","Accra Weija Terminal 2",1,0,0,3.02,22.55
+"Kumasi","Kumasi Ejisu Terminal 13",0,0,0,0,0
+"Cape Coast","Cape Coast Essuekyir Terminal 20",0,0,0,0,0
+"Cape Coast","Cape Coast Ekon Terminal 20",0,0,0,0,0
+"Takoradi","Takoradi Tanokrom Terminal 24",0,0,0,0,0
+"Kumasi","Kumasi Santasi Terminal 7",0,0,0,0,0
+"Accra","Accra Osu Terminal 3",0,0,0,0,0
+"Tamale","Tamale Lamashegu Terminal 3",0,0,0,0,0
+"Kumasi","Kumasi Atonsu Terminal 7",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 1",0,0,0,0,0
+"Takoradi","Takoradi Sekondi Terminal 13",0,0,0,0,0
+"Takoradi","Takoradi Inchaban Terminal 16",0,0,0,0,0
+"Accra","Accra Tema Terminal 14",0,0,0,0,0
+"Kumasi","Kumasi Tafo Terminal 20",0,0,0,0,0
+"Cape Coast","Cape Coast Essuekyir Terminal 10",0,0,0,0,0
+"Kumasi","Kumasi Asafo Terminal 3",0,0,0,0,0
+"Accra","Accra Tema Terminal 5",0,0,0,0,0
+"Tamale","Tamale Kanvilli Terminal 23",0,0,0,0,0
+"Tamale","Tamale Kukuo Terminal 19",0,0,0,0,0
+"Takoradi","Takoradi Inchaban Terminal 15",0,0,0,0,0
+"Kumasi","Kumasi Ejisu Terminal 19",0,0,0,0,0
+"Takoradi","Takoradi Anaji Terminal 21",0,0,0,0,0
+"Kumasi","Kumasi Kwadaso Terminal 13",0,0,0,0,0
+"Tamale","Tamale Buipe Road Terminal 15",0,0,0,0,0
+"Takoradi","Takoradi Essikado Terminal 23",0,0,0,0,0
+"Takoradi","Takoradi Inchaban Terminal 6",0,0,0,0,0
+"Accra","Accra Osu Terminal 17",0,0,0,0,0
+"Cape Coast","Cape Coast Bakaano Terminal 14",0,0,0,0,0
+"Kumasi","Kumasi Ejisu Terminal 3",0,0,0,0,0
+"Kumasi","Kumasi Suame Terminal 16",0,0,0,0,0
+"Accra","Accra Osu Terminal 21",0,0,0,0,0
+"Cape Coast","Cape Coast Nkanfoa Terminal 13",0,0,0,0,0
+"Accra","Accra Circle Terminal 20",0,0,0,0,0
+"Kumasi","Kumasi Tafo Terminal 23",0,0,0,0,0
+"Takoradi","Takoradi Essikado Terminal 5",0,0,0,0,0
+"Takoradi","Takoradi Kojokrom Terminal 12",0,0,0,0,0
+"Cape Coast","Cape Coast Abura Terminal 15",0,0,0,0,0
+"Tamale","Tamale Kalpohin Terminal 1",0,0,0,0,0
+"Cape Coast","Cape Coast Moree Terminal 22",0,0,0,0,0
+"Accra","Accra Adenta Terminal 22",0,0,0,0,0
+"Takoradi","Takoradi Kojokrom Terminal 14",0,0,0,0,0
+"Tamale","Tamale Tishigu Terminal 1",0,0,0,0,0
+"Tamale","Tamale Kanvilli Terminal 15",0,0,0,0,0
+"Cape Coast","Cape Coast Kotokuraba Terminal 6",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 21",0,0,0,0,0
+"Accra","Accra Adenta Terminal 5",0,0,0,0,0
+"Takoradi","Takoradi Effiakuma Terminal 17",0,0,0,0,0
+"Accra","Accra East Legon Terminal 19",0,0,0,0,0
+"Tamale","Tamale Vitting Terminal 8",0,0,0,0,0
+"Takoradi","Takoradi Sekondi Terminal 5",0,0,0,0,0
+"Accra","Accra Madina Terminal 9",0,0,0,0,0
+"Kumasi","Kumasi Adum Terminal 14",0,0,0,0,0
+"Takoradi","Takoradi Sekondi Terminal 18",0,0,0,0,0
+"Cape Coast","Cape Coast UCC Gate Terminal 18",0,0,0,0,0
+"Cape Coast","Cape Coast Moree Terminal 8",0,0,0,0,0
+"Takoradi","Takoradi Effiakuma Terminal 8",0,0,0,0,0
+"Accra","Accra Weija Terminal 11",0,0,0,0,0
+"Accra","Accra Weija Terminal 21",0,0,0,0,0
+"Cape Coast","Cape Coast Elmina Junction Terminal 22",0,0,0,0,0
+"Tamale","Tamale Tishigu Terminal 3",0,0,0,0,0
+"Kumasi","Kumasi Ayigya Terminal 2",0,0,0,0,0
+"Accra","Accra Circle Terminal 13",0,0,0,0,0
+"Accra","Accra Osu Terminal 15",0,0,0,0,0
+"Cape Coast","Cape Coast UCC Gate Terminal 7",0,0,0,0,0
+"Cape Coast","Cape Coast Bakaano Terminal 23",0,0,0,0,0
+"Tamale","Tamale Gumani Terminal 20",0,0,0,0,0
+"Accra","Accra Circle Terminal 14",0,0,0,0,0
+"Kumasi","Kumasi Bantama Terminal 13",0,0,0,0,0
+"Takoradi","Takoradi Mpintsin Terminal 1",0,0,0,0,0
+"Takoradi","Takoradi Mpintsin Terminal 12",0,0,0,0,0
+"Accra","Accra Lapaz Terminal 11",0,0,0,0,0
+"Accra","Accra Tudu Terminal 18",0,0,0,0,0
+"Tamale","Tamale Datoyili Terminal 22",0,0,0,0,0
+"Tamale","Tamale Vitting Terminal 10",0,0,0,0,0
+"Takoradi","Takoradi Tanokrom Terminal 4",0,0,0,0,0
+"Accra","Accra Dansoman Terminal 21",0,0,0,0,0
+"Kumasi","Kumasi Tafo Terminal 15",0,0,0,0,0
+"Tamale","Tamale Jisonayili Terminal 11",0,0,0,0,0
+"Cape Coast","Cape Coast Essuekyir Terminal 8",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 15",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 2",0,0,0,0,0
+"Tamale","Tamale Nyohini Terminal 6",0,0,0,0,0
+"Cape Coast","Cape Coast Kakumdo Terminal 5",0,0,0,0,0
+"Cape Coast","Cape Coast Pedu Terminal 24",0,0,0,0,0
+"Accra","Accra Weija Terminal 9",0,0,0,0,0
+"Takoradi","Takoradi Kwesimintsim Terminal 17",0,0,0,0,0
+"Cape Coast","Cape Coast Nkanfoa Terminal 23",0,0,0,0,0
+"Takoradi","Takoradi Essikado Terminal 1",0,0,0,0,0
+"Kumasi","Kumasi Suame Terminal 9",0,0,0,0,0
+"Accra","Accra Weija Terminal 13",0,0,0,0,0
+"Accra","Accra Dansoman Terminal 8",0,0,0,0,0
+"Kumasi","Kumasi Ayigya Terminal 8",0,0,0,0,0
+"Accra","Accra Osu Terminal 4",0,0,0,0,0
+"Accra","Accra Weija Terminal 20",0,0,0,0,0
+"Takoradi","Takoradi Essikado Terminal 19",0,0,0,0,0
+"Kumasi","Kumasi Santasi Terminal 10",0,0,0,0,0
+"Tamale","Tamale Choggu Terminal 7",0,0,0,0,0
+"Kumasi","Kumasi Tech Junction Terminal 10",0,0,0,0,0
+"Cape Coast","Cape Coast Amamoma Terminal 8",0,0,0,0,0
+"Tamale","Tamale Sagnarigu Terminal 1",0,0,0,0,0
+"Accra","Accra Lapaz Terminal 7",0,0,0,0,0
+"Cape Coast","Cape Coast Ekon Terminal 16",0,0,0,0,0
+"Accra","Accra Tema Terminal 20",0,0,0,0,0
+"Kumasi","Kumasi Kwadaso Terminal 21",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 14",0,0,0,0,0
+"Kumasi","Kumasi Tech Junction Terminal 1",0,0,0,0,0
+"Takoradi","Takoradi Essikado Terminal 21",0,0,0,0,0
+"Kumasi","Kumasi Atonsu Terminal 11",0,0,0,0,0
+"Tamale","Tamale Kanvilli Terminal 2",0,0,0,0,0
+"Tamale","Tamale Gumani Terminal 21",0,0,0,0,0
+"Kumasi","Kumasi Tech Junction Terminal 3",0,0,0,0,0
+"Takoradi","Takoradi Fijai Terminal 7",0,0,0,0,0
+"Tamale","Tamale Lamashegu Terminal 4",0,0,0,0,0
+"Kumasi","Kumasi Ahodwo Terminal 15",0,0,0,0,0
+"Accra","Accra Achimota Terminal 9",0,0,0,0,0
+"Tamale","Tamale Central Market Terminal 5",0,0,0,0,0
+"Tamale","Tamale Kalpohin Terminal 17",0,0,0,0,0
+"Tamale","Tamale Datoyili Terminal 10",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 4",0,0,0,0,0
+"Takoradi","Takoradi New Takoradi Terminal 20",0,0,0,0,0
+"Accra","Accra Osu Terminal 1",0,0,0,0,0
+"Takoradi","Takoradi Apremdo Terminal 3",0,0,0,0,0
+"Tamale","Tamale Nyohini Terminal 3",0,0,0,0,0
+"Kumasi","Kumasi Asafo Terminal 16",0,0,0,0,0
+"Accra","Accra Osu Terminal 11",0,0,0,0,0
+"Accra","Accra Airport Terminal 23",0,0,0,0,0
+"Accra","Accra Tema Terminal 4",0,0,0,0,0
+"Takoradi","Takoradi Anaji Terminal 19",0,0,0,0,0
+"Kumasi","Kumasi Kejetia Terminal 2",0,0,0,0,0
+"Accra","Accra Weija Terminal 4",0,0,0,0,0
+"Tamale","Tamale Vitting Terminal 12",0,0,0,0,0
+"Accra","Accra Kasoa Terminal 24",0,0,0,0,0
+"Kumasi","Kumasi Kejetia Terminal 1",0,0,0,0,0
+"Cape Coast","Cape Coast Elmina Junction Terminal 4",0,0,0,0,0
+"Accra","Accra Tudu Terminal 8",0,0,0,0,0
+"Cape Coast","Cape Coast Adisadel Terminal 14",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 6",0,0,0,0,0
+"Accra","Accra Kasoa Terminal 23",0,0,0,0,0
+"Accra","Accra Spintex Terminal 24",0,0,0,0,0
+"Accra","Accra Tema Terminal 2",0,0,0,0,0
+"Accra","Accra Kasoa Terminal 17",0,0,0,0,0
+"Cape Coast","Cape Coast Bakaano Terminal 16",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 10",0,0,0,0,0
+"Takoradi","Takoradi Kojokrom Terminal 18",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 20",0,0,0,0,0
+"Accra","Accra Kasoa Terminal 15",0,0,0,0,0
+"Accra","Accra Tema Terminal 15",0,0,0,0,0
+"Takoradi","Takoradi Fijai Terminal 18",0,0,0,0,0
+"Kumasi","Kumasi Tafo Terminal 1",0,0,0,0,0
+"Cape Coast","Cape Coast Pedu Terminal 20",0,0,0,0,0
+"Accra","Accra Lapaz Terminal 14",0,0,0,0,0
+"Accra","Accra Airport Terminal 13",0,0,0,0,0
+"Kumasi","Kumasi Sofoline Terminal 2",0,0,0,0,0
+"Takoradi","Takoradi Inchaban Terminal 17",0,0,0,0,0
+"Takoradi","Takoradi Kwesimintsim Terminal 11",0,0,0,0,0
+"Tamale","Tamale Sagnarigu Terminal 20",0,0,0,0,0
+"Accra","Accra Osu Terminal 19",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 10",0,0,0,0,0
+"Accra","Accra Airport Terminal 17",0,0,0,0,0
+"Kumasi","Kumasi Kejetia Terminal 10",0,0,0,0,0
+"Tamale","Tamale Choggu Terminal 11",0,0,0,0,0
+"Takoradi","Takoradi Kojokrom Terminal 6",0,0,0,0,0
+"Takoradi","Takoradi New Takoradi Terminal 8",0,0,0,0,0
+"Kumasi","Kumasi Asafo Terminal 19",0,0,0,0,0
+"Cape Coast","Cape Coast Amamoma Terminal 18",0,0,0,0,0
+"Cape Coast","Cape Coast Essuekyir Terminal 2",0,0,0,0,0
+"Cape Coast","Cape Coast Essuekyir Terminal 9",0,0,0,0,0
+"Kumasi","Kumasi Ejisu Terminal 16",0,0,0,0,0
+"Cape Coast","Cape Coast Elmina Junction Terminal 5",0,0,0,0,0
+"Kumasi","Kumasi Sofoline Terminal 24",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 24",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 1",0,0,0,0,0
+"Kumasi","Kumasi Ayigya Terminal 18",0,0,0,0,0
+"Kumasi","Kumasi Bantama Terminal 15",0,0,0,0,0
+"Cape Coast","Cape Coast Abura Terminal 10",0,0,0,0,0
+"Accra","Accra Circle Terminal 2",0,0,0,0,0
+"Accra","Accra Lapaz Terminal 10",0,0,0,0,0
+"Takoradi","Takoradi Kwesimintsim Terminal 4",0,0,0,0,0
+"Takoradi","Takoradi Sekondi Terminal 21",0,0,0,0,0
+"Accra","Accra Tema Terminal 17",0,0,0,0,0
+"Takoradi","Takoradi Airport Ridge Terminal 22",0,0,0,0,0
+"Accra","Accra Madina Terminal 17",0,0,0,0,0
+"Cape Coast","Cape Coast Moree Terminal 14",0,0,0,0,0
+"Kumasi","Kumasi Asafo Terminal 4",0,0,0,0,0
+"Takoradi","Takoradi Tanokrom Terminal 19",0,0,0,0,0
+"Tamale","Tamale Vitting Terminal 14",0,0,0,0,0
+"Kumasi","Kumasi Adum Terminal 11",0,0,0,0,0
+"Cape Coast","Cape Coast Adisadel Terminal 15",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 24",0,0,0,0,0
+"Kumasi","Kumasi Abuakwa Terminal 22",0,0,0,0,0
+"Kumasi","Kumasi Abuakwa Terminal 21",0,0,0,0,0
+"Accra","Accra Circle Terminal 16",0,0,0,0,0
+"Takoradi","Takoradi Fijai Terminal 4",0,0,0,0,0
+"Tamale","Tamale Vitting Terminal 6",0,0,0,0,0
+"Kumasi","Kumasi Tech Junction Terminal 13",0,0,0,0,0
+"Takoradi","Takoradi Market Circle Terminal 8",0,0,0,0,0
+"Tamale","Tamale Jisonayili Terminal 13",0,0,0,0,0
+"Takoradi","Takoradi Sekondi Terminal 7",0,0,0,0,0
+"Tamale","Tamale Buipe Road Terminal 6",0,0,0,0,0
+"Cape Coast","Cape Coast Elmina Junction Terminal 2",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 9",0,0,0,0,0
+"Kumasi","Kumasi Santasi Terminal 14",0,0,0,0,0
+"Accra","Accra Madina Terminal 24",0,0,0,0,0
+"Tamale","Tamale Nyohini Terminal 7",0,0,0,0,0
+"Cape Coast","Cape Coast Adisadel Terminal 22",0,0,0,0,0
+"Tamale","Tamale Buipe Road Terminal 16",0,0,0,0,0
+"Takoradi","Takoradi Market Circle Terminal 23",0,0,0,0,0
+"Tamale","Tamale Aboabo Terminal 23",0,0,0,0,0
+"Tamale","Tamale Sagnarigu Terminal 23",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 19",0,0,0,0,0
+"Accra","Accra East Legon Terminal 6",0,0,0,0,0
+"Cape Coast","Cape Coast Nkanfoa Terminal 16",0,0,0,0,0
+"Tamale","Tamale Datoyili Terminal 5",0,0,0,0,0
+"Cape Coast","Cape Coast Nkanfoa Terminal 11",0,0,0,0,0
+"Kumasi","Kumasi Tafo Terminal 22",0,0,0,0,0
+"Kumasi","Kumasi Abuakwa Terminal 12",0,0,0,0,0
+"Kumasi","Kumasi Santasi Terminal 24",0,0,0,0,0
+"Kumasi","Kumasi Ayigya Terminal 5",0,0,0,0,0
+"Tamale","Tamale Kukuo Terminal 9",0,0,0,0,0
+"Cape Coast","Cape Coast Adisadel Terminal 1",0,0,0,0,0
+"Tamale","Tamale Kanvilli Terminal 13",0,0,0,0,0
+"Cape Coast","Cape Coast Ayensu Terminal 4",0,0,0,0,0
+"Kumasi","Kumasi Atonsu Terminal 1",0,0,0,0,0
+"Accra","Accra Kasoa Terminal 5",0,0,0,0,0
+"Tamale","Tamale Jisonayili Terminal 22",0,0,0,0,0
+"Kumasi","Kumasi Tech Junction Terminal 20",0,0,0,0,0
+"Takoradi","Takoradi Apremdo Terminal 7",0,0,0,0,0
+"Accra","Accra Spintex Terminal 5",0,0,0,0,0
+"Accra","Accra Dansoman Terminal 3",0,0,0,0,0
+"Cape Coast","Cape Coast Ayensu Terminal 15",0,0,0,0,0
+"Accra","Accra Lapaz Terminal 6",0,0,0,0,0
+"Kumasi","Kumasi Ayigya Terminal 17",0,0,0,0,0
+"Kumasi","Kumasi Santasi Terminal 17",0,0,0,0,0
+"Cape Coast","Cape Coast Essuekyir Terminal 1",0,0,0,0,0
+"Takoradi","Takoradi Apremdo Terminal 20",0,0,0,0,0
+"Accra","Accra Weija Terminal 22",0,0,0,0,0
+"Takoradi","Takoradi Ntankoful Terminal 19",0,0,0,0,0
+"Takoradi","Takoradi Tanokrom Terminal 3",0,0,0,0,0
+"Tamale","Tamale Aboabo Terminal 5",0,0,0,0,0
+"Takoradi","Takoradi Market Circle Terminal 15",0,0,0,0,0
+"Cape Coast","Cape Coast Ekon Terminal 23",0,0,0,0,0
+"Cape Coast","Cape Coast Ekon Terminal 2",0,0,0,0,0
+"Accra","Accra Kaneshie Terminal 16",0,0,0,0,0
+"Cape Coast","Cape Coast Moree Terminal 23",0,0,0,0,0
+"Cape Coast","Cape Coast Amamoma Terminal 9",0,0,0,0,0
+"Takoradi","Takoradi Mpintsin Terminal 7",0,0,0,0,0
+"Kumasi","Kumasi Ejisu Terminal 17",0,0,0,0,0
+"Kumasi","Kumasi Ahodwo Terminal 17",0,0,0,0,0
+"Takoradi","Takoradi Tanokrom Terminal 21",0,0,0,0,0
+"Kumasi","Kumasi Santasi Terminal 23",0,0,0,0,0
+"Accra","Accra Circle Terminal 10",0,0,0,0,0
+"Takoradi","Takoradi New Takoradi Terminal 13",0,0,0,0,0
+"Tamale","Tamale Aboabo Terminal 18",0,0,0,0,0
+"Accra","Accra Lapaz Terminal 4",0,0,0,0,0
+"Cape Coast","Cape Coast UCC Gate Terminal 19",0,0,0,0,0
+"Accra","Accra Spintex Terminal 23",0,0,0,0,0
+"Cape Coast","Cape Coast Moree Terminal 3",0,0,0,0,0
+"Kumasi","Kumasi Abuakwa Terminal 9",0,0,0,0,0
+"Takoradi","Takoradi Anaji Terminal 2",0,0,0,0,0
+"Cape Coast","Cape Coast Elmina Junction Terminal 19",0,0,0,0,0
+"Kumasi","Kumasi Tafo Terminal 13",0,0,0,0,0
+"Tamale","Tamale Choggu Terminal 16",0,0,0,0,0
+"Tamale","Tamale Gumani Terminal 5",0,0,0,0,0
+"Tamale","Tamale Datoyili Terminal 21",0,0,0,0,0
+"Tamale","Tamale Datoyili Terminal 3",0,0,0,0,0
+"Tamale","Tamale Central Market Terminal 12",0,0,0,0,0
+"Cape Coast","Cape Coast Amamoma Terminal 19",0,0,0,0,0
+"Cape Coast","Cape Coast Kakumdo Terminal 3",0,0,0,0,0
+"Kumasi","Kumasi Atonsu Terminal 19",0,0,0,0,0
