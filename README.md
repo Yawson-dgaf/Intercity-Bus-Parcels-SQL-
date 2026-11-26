@@ -17,7 +17,7 @@ The data used in this SQL project was generated with Artificial Intelligence but
 
 ## Results To Business Questions
 
-- [Question 1](results/query_1output.csv)
-- [Question 2](results/query_2outpu.csv)
-- [Question 3](results/query_3output.csv)
-- [Question 4](results/query_4output.csv)
+- [Question 1](Results/results/query_1output.csv)
+- [Question 2](Results/results/query_2outpu.csv)
+- [Question 3](Results/results/query_3output.csv)
+- [Question 4](Results/results/query_4output.csv)
