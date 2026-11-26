@@ -1,0 +1,524 @@
+driver_id,full_name,terminal_name,total_trips,completed_runs
+127,Fiifi Appiah,Kumasi Sofoline Terminal 2,5,4
+238,Kofi Klu,Takoradi Ntankoful Terminal 20,5,4
+363,Appiah Fosu,Accra Circle Terminal 16,5,4
+387,Selorm Yeboah,Accra Kaneshie Terminal 19,4,4
+216,Fatima Torgbor,Accra Kasoa Terminal 17,5,3
+450,Boateng Lamptey,Takoradi Mpintsin Terminal 1,5,3
+251,Ibrahim Osei,Tamale Central Market Terminal 5,4,3
+292,Kwesi Mahama,Accra Adenta Terminal 12,4,3
+432,Nii Sarpong,Kumasi Tech Junction Terminal 12,4,3
+55,Dela Klu,Kumasi Ahodwo Terminal 16,3,3
+63,Efua Abubakar,Takoradi Kojokrom Terminal 12,3,3
+79,Amina Frimpong,Accra Tema Terminal 14,3,3
+277,Annan Ahiable,Kumasi Asafo Terminal 2,3,3
+305,Aba Gyasi,Tamale Kanvilli Terminal 7,3,3
+331,Akosua Essien,Takoradi Ntankoful Terminal 14,5,2
+86,Enyonam Iddrisu,Kumasi Adum Terminal 10,4,2
+100,Abdul Mensah,Kumasi Ayigya Terminal 2,4,2
+14,Sena Darko,Cape Coast Ayensu Terminal 10,3,2
+133,Ibrahim Amponsah,Tamale Lamashegu Terminal 3,3,2
+230,Asante Agyeman,Tamale Jisonayili Terminal 22,3,2
+234,Ama Lamptey,Takoradi Kwesimintsim Terminal 11,3,2
+328,Kobby Annan,Accra Kasoa Terminal 1,3,2
+395,Yaw Mohammed,Kumasi Tech Junction Terminal 10,3,2
+2,Kojo Asante,Kumasi Bantama Terminal 6,2,2
+8,Osei Norgbey,Cape Coast Nkanfoa Terminal 22,2,2
+37,Aba Quansah,Cape Coast UCC Gate Terminal 17,2,2
+46,Sulemana Darko,Kumasi Tech Junction Terminal 12,2,2
+52,Kwame Quansah,Accra Kasoa Terminal 23,2,2
+80,Kobby Amponsah,Takoradi Market Circle Terminal 10,2,2
+163,Maame Doku,Kumasi Ejisu Terminal 13,2,2
+183,Sena Sarpong,Takoradi Essikado Terminal 11,2,2
+190,Edem Danquah,Accra Kasoa Terminal 12,2,2
+194,Kwame Alhassan,Accra Tema Terminal 11,2,2
+205,Afia Darko,Tamale Aboabo Terminal 2,2,2
+232,Boateng Kumi,Takoradi Sekondi Terminal 21,2,2
+317,Abena Norgbey,Kumasi Tafo Terminal 15,2,2
+330,Abena Issahaku,Cape Coast UCC Gate Terminal 17,2,2
+356,Annan Lamptey,Cape Coast Abura Terminal 17,2,2
+371,Abena Lartey,Cape Coast Amamoma Terminal 13,2,2
+383,Kojo Frimpong,Accra Osu Terminal 18,2,2
+405,Esi Quansah,Cape Coast Nkanfoa Terminal 9,2,2
+429,Kobby Mahama,Takoradi Tanokrom Terminal 9,2,2
+436,Quansah Twumasi,Cape Coast Kotokuraba Terminal 18,2,2
+488,Araba Osei,Cape Coast Kakumdo Terminal 24,2,2
+514,Nii Ahiable,Takoradi Sekondi Terminal 13,2,2
+282,Kwabena Annan,Kumasi Kejetia Terminal 10,4,1
+496,Yusif Abubakar,Kumasi Tech Junction Terminal 24,4,1
+45,Musa Klu,Accra East Legon Terminal 12,3,1
+53,Mawuli Owusu,Takoradi Kojokrom Terminal 11,3,1
+54,Araba Fosu,Tamale Vitting Terminal 12,3,1
+113,Araba Essien,Tamale Tishigu Terminal 15,3,1
+128,Sulemana Torgbor,Cape Coast Amamoma Terminal 11,3,1
+165,Halima Mensah,Tamale Kalpohin Terminal 1,3,1
+171,Ibrahim Osman,Takoradi Fijai Terminal 12,3,1
+204,Kobby Annan,Accra Tema Terminal 11,3,1
+295,Ama Lartey,Kumasi Ayigya Terminal 2,3,1
+327,Dzifa Gadzekpo,Tamale Datoyili Terminal 3,3,1
+386,Maame Baffour,Cape Coast Adisadel Terminal 14,3,1
+473,Asante Mohammed,Cape Coast Essuekyir Terminal 2,3,1
+13,Afia Darko,Accra Lapaz Terminal 6,2,1
+27,Ibrahim Quansah,Accra Osu Terminal 4,2,1
+30,Musa Tetteh,Kumasi Ayigya Terminal 8,2,1
+35,Ibrahim Fosu,Tamale Choggu Terminal 8,2,1
+59,Ibrahim Danquah,Takoradi New Takoradi Terminal 15,2,1
+76,Nana Gyasi,Kumasi Sofoline Terminal 7,2,1
+81,Esi Armah,Takoradi Mpintsin Terminal 15,2,1
+89,Yaw Torgbor,Cape Coast UCC Gate Terminal 7,2,1
+122,Edem Gyasi,Accra Tema Terminal 20,2,1
+130,Ama Nkrumah,Cape Coast Abura Terminal 13,2,1
+144,Frimpong Seidu,Kumasi Ejisu Terminal 17,2,1
+157,Abdul Mahama,Takoradi Market Circle Terminal 24,2,1
+161,Abena Gyan,Takoradi Mpintsin Terminal 7,2,1
+177,Kweku Mohammed,Kumasi Asafo Terminal 5,2,1
+180,Kafui Iddrisu,Takoradi Tanokrom Terminal 21,2,1
+182,Yaw Owusu,Cape Coast UCC Gate Terminal 7,2,1
+199,Frimpong Darko,Takoradi Fijai Terminal 12,2,1
+212,Boateng Lamptey,Kumasi Ahodwo Terminal 15,2,1
+241,Mensah Iddrisu,Kumasi Kejetia Terminal 10,2,1
+255,Paa Ahiable,Accra Circle Terminal 20,2,1
+256,Mensah Abubakar,Accra Lapaz Terminal 6,2,1
+276,Nii Twumasi,Takoradi Ntankoful Terminal 24,2,1
+281,Appiah Seidu,Kumasi Tech Junction Terminal 20,2,1
+294,Fatima Baffour,Tamale Vitting Terminal 6,2,1
+306,Nii Darko,Accra Tema Terminal 15,2,1
+338,Sulemana Mensah,Tamale Nyohini Terminal 3,2,1
+340,Sena Essien,Tamale Tishigu Terminal 15,2,1
+380,Tetteh Badu,Kumasi Asafo Terminal 16,2,1
+394,Mensah Kyei,Accra Madina Terminal 17,2,1
+403,Kofi Mohammed,Accra Lapaz Terminal 22,2,1
+404,Quansah Abubakar,Accra Spintex Terminal 5,2,1
+413,Mensah Danquah,Kumasi Bantama Terminal 15,2,1
+433,Musa Gyan,Accra Achimota Terminal 18,2,1
+445,Kwabena Issahaku,Takoradi Ntankoful Terminal 2,2,1
+446,Akosua Sarpong,Kumasi Santasi Terminal 24,2,1
+453,Aba Norgbey,Cape Coast Moree Terminal 21,2,1
+455,Dela Annan,Kumasi Abuakwa Terminal 12,2,1
+458,Ibrahim Tetteh,Accra Tema Terminal 13,2,1
+479,Tetteh Tetteh,Accra Kaneshie Terminal 9,2,1
+487,Osei Amponsah,Accra Tudu Terminal 22,2,1
+507,Enyonam Doku,Cape Coast UCC Gate Terminal 16,2,1
+516,Dela Opoku,Kumasi Kejetia Terminal 21,2,1
+9,Osei Yeboah,Accra Osu Terminal 21,1,1
+10,Aba Doku,Kumasi Atonsu Terminal 18,1,1
+17,Paa Osei,Accra Dansoman Terminal 21,1,1
+21,Mariam Frimpong,Cape Coast Moree Terminal 23,1,1
+22,Aba Klutse,Takoradi Essikado Terminal 2,1,1
+24,Edem Agyeman,Cape Coast Adisadel Terminal 6,1,1
+31,Kojo Darko,Kumasi Tech Junction Terminal 11,1,1
+38,Kofi Yeboah,Accra Achimota Terminal 19,1,1
+43,Appiah Tetteh,Tamale Kanvilli Terminal 23,1,1
+50,Kweku Lartey,Takoradi Sekondi Terminal 16,1,1
+51,Boateng Klutse,Takoradi Effiakuma Terminal 10,1,1
+57,Efua Hagan,Tamale Sagnarigu Terminal 20,1,1
+66,Sena Gadzekpo,Tamale Gumani Terminal 5,1,1
+74,Araba Gyan,Takoradi New Takoradi Terminal 15,1,1
+83,Appiah Fosu,Accra Spintex Terminal 1,1,1
+88,Kofi Annan,Kumasi Ahodwo Terminal 15,1,1
+95,Kwesi Amponsah,Accra Kaneshie Terminal 13,1,1
+97,Enyonam Klutse,Accra Weija Terminal 2,1,1
+101,Asante Iddrisu,Accra Dansoman Terminal 3,1,1
+102,Paa Armah,Accra Osu Terminal 17,1,1
+104,Aba Klutse,Kumasi Ejisu Terminal 4,1,1
+111,Osei Osman,Tamale Nyohini Terminal 6,1,1
+114,Nii Yeboah,Cape Coast Kakumdo Terminal 8,1,1
+115,Kojo Yakubu,Takoradi Kojokrom Terminal 24,1,1
+116,Ama Iddrisu,Accra East Legon Terminal 6,1,1
+117,Abdul Yakubu,Takoradi Market Circle Terminal 3,1,1
+121,Fiifi Armah,Accra Osu Terminal 18,1,1
+126,Fatima Mohammed,Cape Coast Amamoma Terminal 18,1,1
+131,Yusif Annan,Accra Kasoa Terminal 17,1,1
+132,Sulemana Mahama,Cape Coast Amamoma Terminal 8,1,1
+136,Adwoa Salifu,Cape Coast Elmina Junction Terminal 22,1,1
+146,Quansah Norgbey,Kumasi Kejetia Terminal 20,1,1
+151,Edem Alhassan,Kumasi Atonsu Terminal 15,1,1
+152,Halima Amponsah,Kumasi Abuakwa Terminal 22,1,1
+155,Fiifi Salifu,Takoradi Ntankoful Terminal 20,1,1
+156,Frimpong Iddrisu,Kumasi Santasi Terminal 12,1,1
+158,Kobby Badu,Takoradi Sekondi Terminal 10,1,1
+160,Frimpong Danquah,Takoradi Kojokrom Terminal 12,1,1
+162,Asante Gyasi,Takoradi Ntankoful Terminal 10,1,1
+164,Halima Danquah,Takoradi Sekondi Terminal 16,1,1
+170,Mensah Essien,Accra Circle Terminal 8,1,1
+181,Annan Agbeko,Takoradi Ntankoful Terminal 6,1,1
+185,Kojo Klu,Accra Madina Terminal 24,1,1
+193,Abena Kumi,Kumasi Ahodwo Terminal 17,1,1
+206,Appiah Lamptey,Takoradi New Takoradi Terminal 15,1,1
+208,Kafui Yeboah,Cape Coast Pedu Terminal 15,1,1
+210,Efua Nkrumah,Kumasi Ejisu Terminal 8,1,1
+223,Amina Osman,Tamale Kanvilli Terminal 22,1,1
+225,Boateng Torgbor,Cape Coast Kotokuraba Terminal 18,1,1
+228,Enyonam Frimpong,Cape Coast Kotokuraba Terminal 18,1,1
+237,Mawuli Agyeman,Accra Tudu Terminal 8,1,1
+243,Abena Mohammed,Cape Coast Amamoma Terminal 9,1,1
+246,Mensah Klutse,Tamale Vitting Terminal 9,1,1
+248,Kwabena Danquah,Takoradi Ntankoful Terminal 1,1,1
+249,Nana Klutse,Kumasi Ahodwo Terminal 24,1,1
+252,Zainab Mohammed,Takoradi Apremdo Terminal 1,1,1
+254,Dzifa Mensah,Tamale Gumani Terminal 21,1,1
+260,Zainab Sarpong,Accra Circle Terminal 7,1,1
+267,Ama Armah,Kumasi Adum Terminal 22,1,1
+272,Dela Agyeman,Tamale Kanvilli Terminal 22,1,1
+274,Quansah Lartey,Accra Tudu Terminal 16,1,1
+283,Paa Agbeko,Tamale Tishigu Terminal 1,1,1
+286,Maame Seidu,Accra Weija Terminal 7,1,1
+287,Kofi Annan,Cape Coast Adisadel Terminal 22,1,1
+290,Kobby Inkoom,Accra Weija Terminal 22,1,1
+296,Osei Danquah,Accra Kasoa Terminal 23,1,1
+301,Amina Yeboah,Accra Achimota Terminal 10,1,1
+309,Kwame Yeboah,Accra Dansoman Terminal 23,1,1
+311,Abdul Agyeman,Takoradi Ntankoful Terminal 20,1,1
+312,Kwame Osman,Accra Tudu Terminal 22,1,1
+314,Abdul Kumi,Cape Coast Essuekyir Terminal 11,1,1
+321,Owusu Torgbor,Accra Lapaz Terminal 10,1,1
+323,Ibrahim Fosu,Kumasi Ayigya Terminal 19,1,1
+325,Efua Issahaku,Tamale Nyohini Terminal 19,1,1
+345,Akosua Agbeko,Takoradi Market Circle Terminal 3,1,1
+346,Paa Abubakar,Accra Spintex Terminal 4,1,1
+350,Fatima Armah,Kumasi Adum Terminal 14,1,1
+351,Esi Mahama,Kumasi Asafo Terminal 4,1,1
+355,Tetteh Osman,Cape Coast Moree Terminal 3,1,1
+359,Akosua Salifu,Accra Airport Terminal 23,1,1
+362,Dela Gadzekpo,Tamale Buipe Road Terminal 6,1,1
+364,Yaw Abubakar,Tamale Gumani Terminal 20,1,1
+369,Owusu Klu,Tamale Tishigu Terminal 15,1,1
+381,Kobby Asante,Kumasi Ejisu Terminal 3,1,1
+382,Kobby Hagan,Kumasi Kejetia Terminal 1,1,1
+384,Kwame Mensah,Accra Tema Terminal 11,1,1
+398,Araba Quansah,Accra Spintex Terminal 14,1,1
+402,Tetteh Issahaku,Takoradi Tanokrom Terminal 24,1,1
+409,Paa Inkoom,Accra Kaneshie Terminal 10,1,1
+410,Enyonam Boateng,Cape Coast Moree Terminal 8,1,1
+412,Kojo Badu,Kumasi Abuakwa Terminal 18,1,1
+417,Fatima Annan,Kumasi Kejetia Terminal 8,1,1
+420,Frimpong Issahaku,Cape Coast Moree Terminal 8,1,1
+421,Annan Yeboah,Tamale Buipe Road Terminal 24,1,1
+422,Fiifi Mohammed,Takoradi Market Circle Terminal 3,1,1
+427,Efua Osei,Takoradi Anaji Terminal 21,1,1
+428,Kwame Doku,Kumasi Ejisu Terminal 16,1,1
+438,Mariam Armah,Accra Kaneshie Terminal 20,1,1
+440,Kofi Yeboah,Tamale Sagnarigu Terminal 23,1,1
+443,Sulemana Doku,Accra Weija Terminal 21,1,1
+459,Efua Salifu,Accra Osu Terminal 3,1,1
+460,Adwoa Doku,Accra Dansoman Terminal 21,1,1
+461,Musa Mahama,Takoradi Market Circle Terminal 8,1,1
+465,Kobby Agyeman,Accra Weija Terminal 20,1,1
+466,Sena Twumasi,Cape Coast Ayensu Terminal 10,1,1
+474,Nii Lartey,Kumasi Asafo Terminal 7,1,1
+477,Edem Armah,Accra Lapaz Terminal 7,1,1
+484,Kojo Essien,Accra Kasoa Terminal 23,1,1
+490,Musa Armah,Tamale Datoyili Terminal 5,1,1
+499,Frimpong Sarpong,Kumasi Ejisu Terminal 17,1,1
+500,Efua Annan,Takoradi Fijai Terminal 5,1,1
+501,Zainab Inkoom,Tamale Buipe Road Terminal 18,1,1
+503,Ama Boateng,Tamale Buipe Road Terminal 18,1,1
+506,Abena Nkrumah,Tamale Datoyili Terminal 5,1,1
+510,Boateng Mohammed,Kumasi Asafo Terminal 5,1,1
+512,Kafui Tetteh,Cape Coast Adisadel Terminal 12,1,1
+520,Enyonam Quansah,Tamale Tishigu Terminal 10,1,1
+135,Appiah Quansah,Cape Coast Elmina Junction Terminal 4,3,0
+26,Edem Danquah,Tamale Kalpohin Terminal 8,2,0
+73,Edem Salifu,Cape Coast Nkanfoa Terminal 13,2,0
+85,Nii Klu,Kumasi Santasi Terminal 10,2,0
+99,Appiah Kumi,Cape Coast Ekon Terminal 10,2,0
+103,Abdul Kyei,Kumasi Santasi Terminal 17,2,0
+119,Edem Nkrumah,Accra Tema Terminal 11,2,0
+142,Frimpong Essien,Takoradi Kojokrom Terminal 12,2,0
+143,Yusif Essien,Tamale Kanvilli Terminal 2,2,0
+178,Zainab Seidu,Cape Coast Essuekyir Terminal 9,2,0
+189,Quansah Agbeko,Takoradi Tanokrom Terminal 3,2,0
+191,Kojo Norgbey,Tamale Buipe Road Terminal 24,2,0
+198,Amina Armah,Takoradi Inchaban Terminal 6,2,0
+217,Abdul Danquah,Kumasi Tech Junction Terminal 24,2,0
+219,Ama Osman,Kumasi Adum Terminal 22,2,0
+221,Efua Frimpong,Takoradi Mpintsin Terminal 18,2,0
+222,Nana Frimpong,Accra Kaneshie Terminal 9,2,0
+288,Frimpong Baffour,Accra Tudu Terminal 16,2,0
+352,Annan Gyan,Kumasi Asafo Terminal 4,2,0
+388,Amina Frimpong,Kumasi Ahodwo Terminal 1,2,0
+401,Annan Sarpong,Tamale Gumani Terminal 5,2,0
+444,Dela Tetteh,Tamale Kalpohin Terminal 8,2,0
+495,Owusu Opoku,Cape Coast Abura Terminal 17,2,0
+515,Ibrahim Doku,Tamale Jisonayili Terminal 24,2,0
+4,Araba Alhassan,Takoradi Anaji Terminal 22,1,0
+15,Kafui Osei,Kumasi Santasi Terminal 7,1,0
+18,Kafui Gyasi,Kumasi Bantama Terminal 15,1,0
+28,Fiifi Danquah,Accra Achimota Terminal 20,1,0
+33,Kwame Kumi,Accra Adenta Terminal 12,1,0
+40,Ama Kyei,Cape Coast Adisadel Terminal 6,1,0
+41,Kwabena Tetteh,Tamale Central Market Terminal 13,1,0
+56,Afia Osman,Tamale Kalpohin Terminal 17,1,0
+69,Owusu Gyasi,Kumasi Tech Junction Terminal 4,1,0
+70,Kofi Agbeko,Cape Coast Abura Terminal 17,1,0
+77,Musa Yakubu,Kumasi Kwadaso Terminal 15,1,0
+82,Enyonam Ahiable,Kumasi Sofoline Terminal 14,1,0
+84,Nana Osman,Takoradi Fijai Terminal 18,1,0
+87,Kojo Amponsah,Takoradi Fijai Terminal 7,1,0
+90,Musa Amponsah,Accra Weija Terminal 22,1,0
+93,Appiah Tetteh,Takoradi Kwesimintsim Terminal 17,1,0
+94,Musa Iddrisu,Cape Coast Kakumdo Terminal 24,1,0
+98,Yaw Boateng,Accra Achimota Terminal 18,1,0
+105,Kwame Mahama,Accra Kaneshie Terminal 19,1,0
+107,Afia Kyei,Kumasi Kejetia Terminal 21,1,0
+108,Kobby Seidu,Accra Adenta Terminal 8,1,0
+109,Nana Klu,Accra Spintex Terminal 5,1,0
+118,Kojo Lartey,Takoradi Effiakuma Terminal 10,1,0
+123,Dzifa Agyeman,Accra Kasoa Terminal 17,1,0
+124,Mariam Yakubu,Takoradi Sekondi Terminal 6,1,0
+134,Kwabena Klu,Takoradi Fijai Terminal 7,1,0
+137,Kobby Tetteh,Tamale Kanvilli Terminal 12,1,0
+147,Zainab Osman,Cape Coast Essuekyir Terminal 11,1,0
+148,Adwoa Mohammed,Accra Lapaz Terminal 22,1,0
+150,Sena Salifu,Takoradi Ntankoful Terminal 6,1,0
+154,Amina Mensah,Kumasi Abuakwa Terminal 14,1,0
+159,Kweku Appiah,Accra Kaneshie Terminal 24,1,0
+166,Fatima Mahama,Takoradi Kwesimintsim Terminal 11,1,0
+168,Musa Danquah,Accra Kaneshie Terminal 10,1,0
+175,Afia Hagan,Accra Circle Terminal 10,1,0
+179,Yusif Mahama,Kumasi Tech Junction Terminal 12,1,0
+184,Enyonam Issahaku,Cape Coast Adisadel Terminal 12,1,0
+186,Owusu Frimpong,Kumasi Sofoline Terminal 3,1,0
+200,Halima Kumi,Tamale Choggu Terminal 11,1,0
+203,Frimpong Yeboah,Cape Coast Ayensu Terminal 15,1,0
+215,Mawuli Darko,Tamale Choggu Terminal 18,1,0
+220,Nana Alhassan,Cape Coast Nkanfoa Terminal 13,1,0
+224,Kwame Gyasi,Accra Achimota Terminal 1,1,0
+227,Nana Darko,Cape Coast Nkanfoa Terminal 11,1,0
+229,Afia Seidu,Kumasi Sofoline Terminal 3,1,0
+235,Annan Danquah,Accra Tema Terminal 15,1,0
+242,Abena Kyei,Tamale Central Market Terminal 13,1,0
+245,Dzifa Mahama,Cape Coast Moree Terminal 21,1,0
+250,Maame Osman,Accra Adenta Terminal 8,1,0
+257,Zainab Torgbor,Tamale Buipe Road Terminal 13,1,0
+259,Maame Iddrisu,Takoradi Ntankoful Terminal 22,1,0
+261,Abena Klu,Kumasi Sofoline Terminal 21,1,0
+262,Yusif Annan,Takoradi Apremdo Terminal 7,1,0
+264,Tetteh Lamptey,Kumasi Atonsu Terminal 19,1,0
+265,Afia Agyeman,Kumasi Ayigya Terminal 2,1,0
+269,Sulemana Mohammed,Tamale Kanvilli Terminal 11,1,0
+270,Kwabena Darko,Kumasi Sofoline Terminal 21,1,0
+271,Fiifi Doku,Cape Coast Adisadel Terminal 15,1,0
+285,Maame Gyasi,Tamale Gumani Terminal 2,1,0
+293,Kweku Alhassan,Takoradi Sekondi Terminal 13,1,0
+297,Kweku Appiah,Takoradi Mpintsin Terminal 1,1,0
+298,Efua Klutse,Accra Weija Terminal 7,1,0
+302,Asante Appiah,Cape Coast Ayensu Terminal 4,1,0
+307,Nana Badu,Kumasi Adum Terminal 14,1,0
+318,Fiifi Annan,Kumasi Abuakwa Terminal 22,1,0
+326,Afia Yeboah,Tamale Buipe Road Terminal 24,1,0
+335,Yaw Ahiable,Accra East Legon Terminal 12,1,0
+348,Mariam Doku,Kumasi Adum Terminal 11,1,0
+361,Annan Gadzekpo,Takoradi Ntankoful Terminal 14,1,0
+366,Kwesi Asante,Takoradi Ntankoful Terminal 2,1,0
+372,Aba Norgbey,Kumasi Bantama Terminal 4,1,0
+377,Fatima Ahiable,Kumasi Kejetia Terminal 1,1,0
+378,Kwame Baffour,Kumasi Kwadaso Terminal 14,1,0
+379,Mariam Appiah,Kumasi Kejetia Terminal 7,1,0
+391,Paa Gyasi,Cape Coast Amamoma Terminal 13,1,0
+393,Yaw Nkrumah,Accra Dansoman Terminal 23,1,0
+397,Selorm Danquah,Kumasi Atonsu Terminal 7,1,0
+400,Abena Hagan,Kumasi Kejetia Terminal 20,1,0
+406,Edem Yeboah,Tamale Central Market Terminal 12,1,0
+408,Sena Agbeko,Tamale Vitting Terminal 20,1,0
+418,Kafui Yakubu,Cape Coast Elmina Junction Terminal 19,1,0
+419,Paa Darko,Accra Adenta Terminal 22,1,0
+426,Asante Annan,Takoradi Sekondi Terminal 13,1,0
+430,Kofi Quansah,Tamale Jisonayili Terminal 11,1,0
+431,Quansah Danquah,Kumasi Tech Junction Terminal 10,1,0
+435,Asante Yeboah,Cape Coast Amamoma Terminal 18,1,0
+449,Kwesi Yakubu,Cape Coast Adisadel Terminal 12,1,0
+467,Paa Lartey,Cape Coast Nkanfoa Terminal 11,1,0
+470,Efua Annan,Accra Kasoa Terminal 16,1,0
+492,Yusif Gyan,Takoradi Mpintsin Terminal 17,1,0
+497,Yusif Klu,Tamale Jisonayili Terminal 13,1,0
+502,Kweku Sarpong,Accra Lapaz Terminal 6,1,0
+505,Yusif Doku,Accra East Legon Terminal 19,1,0
+508,Araba Kumi,Kumasi Ejisu Terminal 4,1,0
+513,Kweku Yeboah,Takoradi Kakumdo Terminal 19,1,0
+517,Kobby Boateng,Accra Spintex Terminal 5,1,0
+518,Nana Agbeko,Cape Coast Kakumdo Terminal 3,1,0
+519,Amina Torgbor,Takoradi Sekondi Terminal 16,1,0
+1,Efua Armah,Kumasi Asafo Terminal 7,0,0
+3,Sulemana Opoku,Kumasi Kejetia Terminal 8,0,0
+5,Efua Hagan,Cape Coast Elmina Junction Terminal 22,0,0
+6,Paa Yakubu,Accra Circle Terminal 8,0,0
+7,Kofi Baffour,Tamale Gumani Terminal 5,0,0
+11,Nana Kumi,Accra Achimota Terminal 20,0,0
+12,Musa Amponsah,Accra Achimota Terminal 10,0,0
+16,Mariam Seidu,Tamale Tishigu Terminal 6,0,0
+19,Dzifa Baffour,Kumasi Ahodwo Terminal 16,0,0
+20,Tetteh Fosu,Takoradi Sekondi Terminal 18,0,0
+23,Araba Opoku,Takoradi Tanokrom Terminal 21,0,0
+25,Owusu Fosu,Cape Coast UCC Gate Terminal 21,0,0
+29,Mariam Twumasi,Takoradi Market Circle Terminal 3,0,0
+32,Sena Baffour,Takoradi Kojokrom Terminal 12,0,0
+34,Fatima Armah,Kumasi Ayigya Terminal 19,0,0
+36,Kobby Alhassan,Takoradi Mpintsin Terminal 18,0,0
+39,Kafui Quansah,Tamale Jisonayili Terminal 13,0,0
+42,Sulemana Boateng,Accra Tema Terminal 2,0,0
+44,Aba Hagan,Accra Circle Terminal 10,0,0
+47,Paa Amponsah,Cape Coast Adisadel Terminal 12,0,0
+48,Kwame Mensah,Takoradi Essikado Terminal 1,0,0
+49,Nii Iddrisu,Accra Dansoman Terminal 21,0,0
+58,Edem Badu,Kumasi Sofoline Terminal 14,0,0
+60,Musa Mohammed,Kumasi Santasi Terminal 17,0,0
+61,Osei Sarpong,Takoradi Apremdo Terminal 7,0,0
+62,Abena Lartey,Takoradi Essikado Terminal 1,0,0
+64,Abena Salifu,Accra Kasoa Terminal 1,0,0
+65,Osei Essien,Tamale Vitting Terminal 12,0,0
+67,Asante Agbeko,Cape Coast Bakaano Terminal 14,0,0
+68,Fatima Quansah,Kumasi Atonsu Terminal 1,0,0
+71,Kojo Abubakar,Tamale Central Market Terminal 13,0,0
+72,Musa Lamptey,Tamale Tishigu Terminal 15,0,0
+75,Sulemana Norgbey,Cape Coast Adisadel Terminal 15,0,0
+78,Kafui Doku,Cape Coast Kotokuraba Terminal 20,0,0
+91,Osei Essien,Cape Coast Ayensu Terminal 4,0,0
+92,Efua Gadzekpo,Accra Circle Terminal 10,0,0
+96,Kafui Inkoom,Kumasi Ejisu Terminal 3,0,0
+106,Enyonam Doku,Kumasi Sofoline Terminal 24,0,0
+110,Kwesi Twumasi,Takoradi Essikado Terminal 1,0,0
+112,Tetteh Amponsah,Takoradi Kojokrom Terminal 12,0,0
+120,Afia Mahama,Kumasi Tech Junction Terminal 20,0,0
+125,Amina Opoku,Accra Tudu Terminal 8,0,0
+129,Ibrahim Klutse,Accra Weija Terminal 21,0,0
+138,Amina Hagan,Tamale Datoyili Terminal 10,0,0
+139,Nii Fosu,Tamale Kalpohin Terminal 14,0,0
+140,Abena Twumasi,Kumasi Adum Terminal 23,0,0
+141,Yusif Alhassan,Accra Kaneshie Terminal 8,0,0
+145,Yusif Danquah,Takoradi Apremdo Terminal 3,0,0
+149,Abena Salifu,Cape Coast Pedu Terminal 20,0,0
+153,Araba Lamptey,Accra Osu Terminal 17,0,0
+167,Fiifi Armah,Cape Coast Ayensu Terminal 24,0,0
+169,Mensah Norgbey,Tamale Kalpohin Terminal 16,0,0
+172,Dela Armah,Cape Coast Elmina Junction Terminal 22,0,0
+173,Yusif Quansah,Kumasi Asafo Terminal 17,0,0
+174,Zainab Inkoom,Takoradi Kwesimintsim Terminal 2,0,0
+176,Fatima Yeboah,Takoradi Kojokrom Terminal 12,0,0
+187,Ama Lamptey,Accra Adenta Terminal 8,0,0
+188,Halima Annan,Takoradi Effiakuma Terminal 5,0,0
+192,Amina Agbeko,Tamale Kukuo Terminal 14,0,0
+195,Kobby Mohammed,Tamale Jisonayili Terminal 24,0,0
+196,Kwame Seidu,Kumasi Abuakwa Terminal 21,0,0
+197,Kwabena Torgbor,Takoradi Sekondi Terminal 16,0,0
+201,Abdul Osei,Accra Lapaz Terminal 3,0,0
+202,Mawuli Mensah,Tamale Kalpohin Terminal 17,0,0
+207,Enyonam Lamptey,Tamale Kalpohin Terminal 16,0,0
+209,Kweku Mohammed,Kumasi Kejetia Terminal 6,0,0
+211,Owusu Nkrumah,Kumasi Tech Junction Terminal 3,0,0
+213,Kobby Agbeko,Cape Coast Essuekyir Terminal 11,0,0
+214,Kojo Abubakar,Accra Lapaz Terminal 14,0,0
+218,Quansah Twumasi,Kumasi Ahodwo Terminal 15,0,0
+226,Yaw Gyasi,Takoradi Ntankoful Terminal 24,0,0
+231,Mawuli Agyeman,Tamale Vitting Terminal 9,0,0
+233,Amina Quansah,Accra Tema Terminal 17,0,0
+236,Aba Owusu,Takoradi Essikado Terminal 23,0,0
+239,Asante Inkoom,Cape Coast Amamoma Terminal 7,0,0
+240,Selorm Lamptey,Accra East Legon Terminal 12,0,0
+244,Musa Inkoom,Cape Coast Elmina Junction Terminal 1,0,0
+247,Asante Darko,Cape Coast Abura Terminal 15,0,0
+253,Kweku Amponsah,Accra Kaneshie Terminal 21,0,0
+258,Fatima Gyan,Cape Coast Elmina Junction Terminal 6,0,0
+263,Esi Ahiable,Kumasi Tafo Terminal 15,0,0
+266,Quansah Doku,Takoradi Kwesimintsim Terminal 23,0,0
+268,Fiifi Klutse,Kumasi Abuakwa Terminal 22,0,0
+273,Mawuli Agyeman,Cape Coast Kotokuraba Terminal 6,0,0
+275,Zainab Fosu,Accra Kasoa Terminal 17,0,0
+278,Owusu Hagan,Kumasi Atonsu Terminal 19,0,0
+279,Annan Owusu,Kumasi Atonsu Terminal 15,0,0
+280,Abena Tetteh,Kumasi Santasi Terminal 7,0,0
+284,Kwame Lartey,Takoradi Apremdo Terminal 20,0,0
+289,Kofi Owusu,Cape Coast Essuekyir Terminal 9,0,0
+291,Osei Alhassan,Takoradi Sekondi Terminal 18,0,0
+299,Nana Badu,Kumasi Santasi Terminal 12,0,0
+300,Ibrahim Annan,Kumasi Tafo Terminal 20,0,0
+303,Yusif Salifu,Kumasi Sofoline Terminal 2,0,0
+304,Sena Asante,Takoradi Kwesimintsim Terminal 11,0,0
+308,Amina Klutse,Accra Spintex Terminal 5,0,0
+310,Ama Mahama,Takoradi Apremdo Terminal 8,0,0
+313,Araba Annan,Takoradi Market Circle Terminal 15,0,0
+315,Akosua Owusu,Cape Coast Ola Terminal 9,0,0
+316,Aba Badu,Cape Coast Kakumdo Terminal 5,0,0
+319,Mensah Lartey,Cape Coast Ayensu Terminal 3,0,0
+320,Annan Amponsah,Tamale Jisonayili Terminal 11,0,0
+322,Abdul Lartey,Takoradi Ntankoful Terminal 22,0,0
+324,Yusif Badu,Tamale Kukuo Terminal 14,0,0
+329,Nana Gyasi,Tamale Aboabo Terminal 2,0,0
+332,Ama Nkrumah,Takoradi Mpintsin Terminal 1,0,0
+333,Tetteh Yakubu,Cape Coast Ayensu Terminal 7,0,0
+334,Boateng Hagan,Cape Coast Essuekyir Terminal 10,0,0
+336,Kojo Owusu,Tamale Choggu Terminal 16,0,0
+337,Annan Iddrisu,Kumasi Asafo Terminal 17,0,0
+339,Araba Hagan,Tamale Vitting Terminal 10,0,0
+341,Annan Alhassan,Takoradi Anaji Terminal 23,0,0
+342,Selorm Doku,Tamale Lamashegu Terminal 4,0,0
+343,Ibrahim Lartey,Accra East Legon Terminal 12,0,0
+344,Paa Twumasi,Cape Coast Elmina Junction Terminal 2,0,0
+347,Halima Sarpong,Kumasi Ahodwo Terminal 16,0,0
+349,Fatima Baffour,Takoradi Kwesimintsim Terminal 2,0,0
+353,Kafui Torgbor,Cape Coast Elmina Junction Terminal 5,0,0
+354,Paa Kumi,Accra Circle Terminal 13,0,0
+357,Kafui Mensah,Accra Tema Terminal 11,0,0
+358,Asante Kyei,Tamale Tishigu Terminal 1,0,0
+360,Appiah Gadzekpo,Kumasi Kwadaso Terminal 14,0,0
+365,Abdul Lamptey,Kumasi Ejisu Terminal 4,0,0
+367,Ama Abubakar,Tamale Tishigu Terminal 1,0,0
+368,Dela Badu,Kumasi Sofoline Terminal 12,0,0
+370,Osei Klutse,Cape Coast Kakumdo Terminal 8,0,0
+373,Selorm Kumi,Accra Kaneshie Terminal 15,0,0
+374,Fatima Fosu,Takoradi Fijai Terminal 5,0,0
+375,Osei Boateng,Accra Spintex Terminal 14,0,0
+376,Kafui Yakubu,Tamale Kalpohin Terminal 14,0,0
+385,Dela Quansah,Tamale Kalpohin Terminal 8,0,0
+389,Nii Agbeko,Tamale Vitting Terminal 20,0,0
+390,Kafui Mohammed,Kumasi Kwadaso Terminal 9,0,0
+392,Enyonam Boateng,Accra Osu Terminal 11,0,0
+396,Halima Lartey,Kumasi Kejetia Terminal 6,0,0
+399,Fiifi Twumasi,Cape Coast Ekon Terminal 16,0,0
+407,Nii Quansah,Tamale Kukuo Terminal 19,0,0
+411,Annan Osman,Cape Coast Abura Terminal 15,0,0
+414,Boateng Danquah,Accra Airport Terminal 17,0,0
+415,Quansah Osman,Takoradi Mpintsin Terminal 12,0,0
+416,Owusu Baffour,Accra Tema Terminal 11,0,0
+423,Paa Lartey,Cape Coast Elmina Junction Terminal 2,0,0
+424,Sena Norgbey,Kumasi Santasi Terminal 12,0,0
+425,Quansah Opoku,Kumasi Adum Terminal 10,0,0
+434,Owusu Annan,Cape Coast Ayensu Terminal 10,0,0
+437,Adwoa Gyasi,Accra Osu Terminal 17,0,0
+439,Zainab Lartey,Kumasi Santasi Terminal 12,0,0
+441,Kwame Annan,Accra Spintex Terminal 4,0,0
+442,Frimpong Baffour,Takoradi Mpintsin Terminal 7,0,0
+447,Paa Alhassan,Takoradi Tanokrom Terminal 9,0,0
+448,Sulemana Armah,Accra Kaneshie Terminal 1,0,0
+451,Adwoa Iddrisu,Kumasi Ejisu Terminal 8,0,0
+452,Frimpong Lartey,Accra Weija Terminal 21,0,0
+454,Afia Torgbor,Cape Coast Ayensu Terminal 15,0,0
+456,Dela Armah,Tamale Tishigu Terminal 4,0,0
+457,Kofi Darko,Tamale Datoyili Terminal 10,0,0
+462,Sena Darko,Kumasi Sofoline Terminal 7,0,0
+463,Esi Iddrisu,Accra Lapaz Terminal 6,0,0
+464,Afia Danquah,Accra Lapaz Terminal 14,0,0
+468,Paa Inkoom,Cape Coast Ekon Terminal 10,0,0
+469,Afia Mensah,Cape Coast Amamoma Terminal 17,0,0
+471,Yaw Essien,Kumasi Atonsu Terminal 5,0,0
+472,Tetteh Klu,Kumasi Adum Terminal 23,0,0
+475,Ama Frimpong,Kumasi Atonsu Terminal 18,0,0
+476,Sulemana Klutse,Cape Coast Essuekyir Terminal 8,0,0
+478,Fatima Iddrisu,Tamale Vitting Terminal 6,0,0
+480,Kofi Asante,Tamale Kanvilli Terminal 15,0,0
+481,Kojo Yeboah,Tamale Datoyili Terminal 10,0,0
+482,Ibrahim Seidu,Tamale Aboabo Terminal 2,0,0
+483,Halima Klutse,Cape Coast Ayensu Terminal 3,0,0
+485,Tetteh Danquah,Accra Osu Terminal 4,0,0
+486,Dzifa Yeboah,Takoradi Essikado Terminal 1,0,0
+489,Mensah Mahama,Cape Coast UCC Gate Terminal 16,0,0
+491,Fatima Agbeko,Kumasi Atonsu Terminal 15,0,0
+493,Araba Appiah,Cape Coast Amamoma Terminal 9,0,0
+494,Dzifa Yeboah,Accra Lapaz Terminal 7,0,0
+498,Adwoa Doku,Takoradi Apremdo Terminal 7,0,0
+504,Edem Gadzekpo,Cape Coast Amamoma Terminal 13,0,0
+509,Dela Tetteh,Cape Coast Kakumdo Terminal 24,0,0
+511,Dela Gadzekpo,Accra Adenta Terminal 8,0,0
+517,Kobby Boateng,Accra Spintex Terminal 5,0,0
+518,Nana Agbeko,Cape Coast Kakumdo Terminal 3,0,0
+519,Amina Torgbor,Takoradi Sekondi Terminal 16,0,0
